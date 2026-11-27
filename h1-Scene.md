@@ -34,9 +34,23 @@ H1 CyberScience article: https://link.springer.com/content/pdf/10.1186/s40537-02
 - It leads to many questions about the safe usage of AI, what are the weaknesses related to the usage of IT and how can it be exploited by criminals like hackers for an example.
 - It grows daily so much that It can be hard to keep the Cyber Security up to date, as the weaknesses become more vulnerable without the proper usage of security. 
 
+EDIT:
+- The connection between the scientific article and the blog:
+  - Cybersecurity is something that has to be taken into account, when thinking about AI.
+  - As the AI develops on, we have to keep our cybersecurity up-to-date. For instance, if there are cyberattacks happening that might use AI.
+  - AI Could be exploited in many different ways,, and thus the security need to be up to date.
+  - Could we for an instance predict the possibilities of cyber-attacks? With the instance of AI?.
+
 My thoughts: What will be the future of AI in terms of Cyber Security?
 
 D) Download Debian
 
 <img width="355" height="70" alt="image" src="https://github.com/user-attachments/assets/f41901e1-e7b8-4cfe-9899-fba274c93659" />
 
+References/Sources:
+Accessed 29.10.2026.
+- Darknet Diaries. 2026. Ubiquitti. URL: https://darknetdiaries.com/episode/178/.
+- Journal of Big Data. 2024. Advancing cybersecurity: a comprehensive review of AI-driven detection techniques. URL: https://link.springer.com/content/pdf/10.1186/s40537-024-00957-y.pdf.
+- Karvinen, T. 2026. Cyber Security - 2026 late autumn. URL: https://terokarvinen.com/cyber-security/.
+- Kyberturvallisuuskeskus. 2026. Citrix NetScaler vulnerabilities exploited in Finland. URL: https://www.kyberturvallisuuskeskus.fi/en/news/citrix-netscaler-vulnerabilities-exploited-finland.
+- Schneier on Security. 2026. Hiding Capabilities in AI Models. URL: https://www.schneier.com/blog/archives/2026/10/hiding-capabilities-in-ai-models.html
